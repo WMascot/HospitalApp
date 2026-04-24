@@ -13,58 +13,109 @@ public partial class AppointmentsForm : Form
 
     private void InitializeComponent()
     {
-        this.listBoxAppointments = new ListBox();
-        this.buttonBack = new Button();
-        this.label1 = new Label();
-        this.SuspendLayout();
-        // 
-        // label1
-        // 
-        this.label1.AutoSize = true;
-        this.label1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-        this.label1.Location = new Point(50, 20);
-        this.label1.Name = "label1";
-        this.label1.Size = new Size(150, 19);
-        this.label1.TabIndex = 0;
-        this.label1.Text = "Предстоящие записи:";
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AppointmentsForm));
+        listBoxAppointments = new ListBox();
+        buttonBack = new Button();
+        listBox1 = new ListBox();
+        listBox2 = new ListBox();
+        buttonLogout = new Button();
+        labelWelcome = new Label();
+        SuspendLayout();
         // 
         // listBoxAppointments
         // 
-        this.listBoxAppointments.FormattingEnabled = true;
-        this.listBoxAppointments.ItemHeight = 15;
-        this.listBoxAppointments.Location = new Point(50, 50);
-        this.listBoxAppointments.Name = "listBoxAppointments";
-        this.listBoxAppointments.Size = new Size(200, 184);
-        this.listBoxAppointments.TabIndex = 1;
-        // Пример данных
-        this.listBoxAppointments.Items.Add("05.05.2026, 10:00 - Приём терапевта");
-        this.listBoxAppointments.Items.Add("10.05.2026, 15:30 - УЗИ органов брюшной полости");
+        listBoxAppointments.BackColor = Color.Azure;
+        listBoxAppointments.FormattingEnabled = true;
+        listBoxAppointments.ItemHeight = 15;
+        listBoxAppointments.Items.AddRange(new object[] { "05.05.2026, 10:00 - Приём терапевта", "10.05.2026, 15:30 - УЗИ органов брюшной полости" });
+        listBoxAppointments.Location = new Point(18, 97);
+        listBoxAppointments.MaximumSize = new Size(64, 184);
+        listBoxAppointments.MinimumSize = new Size(64, 184);
+        listBoxAppointments.Name = "listBoxAppointments";
+        listBoxAppointments.Size = new Size(64, 184);
+        listBoxAppointments.TabIndex = 1;
         // 
         // buttonBack
         // 
-        this.buttonBack.Location = new Point(50, 250);
-        this.buttonBack.Name = "buttonBack";
-        this.buttonBack.Size = new Size(200, 40);
-        this.buttonBack.TabIndex = 2;
-        this.buttonBack.Text = "Назад";
-        this.buttonBack.UseVisualStyleBackColor = true;
-        this.buttonBack.Click += new EventHandler(this.buttonBack_Click);
+        buttonBack.BackColor = Color.DarkSlateBlue;
+        buttonBack.ForeColor = Color.White;
+        buttonBack.Location = new Point(82, 324);
+        buttonBack.Name = "buttonBack";
+        buttonBack.Size = new Size(200, 40);
+        buttonBack.TabIndex = 2;
+        buttonBack.Text = "Назад";
+        buttonBack.UseVisualStyleBackColor = false;
+        buttonBack.Click += buttonBack_Click;
+        // 
+        // listBox1
+        // 
+        listBox1.BackColor = Color.Azure;
+        listBox1.FormattingEnabled = true;
+        listBox1.ItemHeight = 15;
+        listBox1.Items.AddRange(new object[] { "05.05.2026, 10:00 - Приём терапевта", "10.05.2026, 15:30 - УЗИ органов брюшной полости" });
+        listBox1.Location = new Point(88, 97);
+        listBox1.MaximumSize = new Size(117, 184);
+        listBox1.MinimumSize = new Size(117, 184);
+        listBox1.Name = "listBox1";
+        listBox1.Size = new Size(117, 184);
+        listBox1.TabIndex = 3;
+        // 
+        // listBox2
+        // 
+        listBox2.BackColor = Color.Azure;
+        listBox2.FormattingEnabled = true;
+        listBox2.ItemHeight = 15;
+        listBox2.Items.AddRange(new object[] { "05.05.2026, 10:00 - Приём терапевта", "10.05.2026, 15:30 - УЗИ органов брюшной полости" });
+        listBox2.Location = new Point(209, 97);
+        listBox2.MinimumSize = new Size(77, 184);
+        listBox2.Name = "listBox2";
+        listBox2.Size = new Size(131, 184);
+        listBox2.TabIndex = 4;
+        // 
+        // buttonLogout
+        // 
+        buttonLogout.BackColor = Color.Transparent;
+        buttonLogout.FlatAppearance.BorderSize = 0;
+        buttonLogout.FlatStyle = FlatStyle.Flat;
+        buttonLogout.ForeColor = Color.White;
+        buttonLogout.Image = (Image)resources.GetObject("buttonLogout.Image");
+        buttonLogout.Location = new Point(8, 2);
+        buttonLogout.Name = "buttonLogout";
+        buttonLogout.Size = new Size(50, 50);
+        buttonLogout.TabIndex = 6;
+        buttonLogout.TextAlign = ContentAlignment.BottomCenter;
+        buttonLogout.UseVisualStyleBackColor = false;
+        buttonLogout.Click += buttonLogout_Click;
+        // 
+        // labelWelcome
+        // 
+        labelWelcome.BackColor = Color.AliceBlue;
+        labelWelcome.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+        labelWelcome.Location = new Point(64, 17);
+        labelWelcome.Name = "labelWelcome";
+        labelWelcome.Size = new Size(250, 35);
+        labelWelcome.TabIndex = 7;
+        labelWelcome.Text = "Предстоящие записи:";
+        labelWelcome.TextAlign = ContentAlignment.MiddleCenter;
         // 
         // AppointmentsForm
         // 
-        this.AutoScaleDimensions = new SizeF(7F, 15F);
-        this.AutoScaleMode = AutoScaleMode.Font;
-        this.ClientSize = new Size(300, 320);
-        this.Controls.Add(this.buttonBack);
-        this.Controls.Add(this.listBoxAppointments);
-        this.Controls.Add(this.label1);
-        this.FormBorderStyle = FormBorderStyle.FixedDialog;
-        this.MaximizeBox = false;
-        this.Name = "AppointmentsForm";
-        this.StartPosition = FormStartPosition.CenterScreen;
-        this.Text = "Предстоящие записи";
-        this.ResumeLayout(false);
-        this.PerformLayout();
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        BackColor = Color.LightBlue;
+        ClientSize = new Size(352, 403);
+        Controls.Add(labelWelcome);
+        Controls.Add(buttonLogout);
+        Controls.Add(listBox2);
+        Controls.Add(listBox1);
+        Controls.Add(buttonBack);
+        Controls.Add(listBoxAppointments);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        Name = "AppointmentsForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Предстоящие записи";
+        ResumeLayout(false);
     }
 
     private void buttonBack_Click(object sender, EventArgs e)
@@ -75,5 +126,18 @@ public partial class AppointmentsForm : Form
 
     private ListBox listBoxAppointments;
     private Button buttonBack;
-    private Label label1;
+    private ListBox listBox1;
+    private ListBox listBox2;
+    private Label labelWelcome;
+    private Button buttonLogout;
+
+    private void label1_Click(object sender, EventArgs e)
+    {
+
+    }
+
+    private void buttonLogout_Click(object sender, EventArgs e)
+    {
+
+    }
 }

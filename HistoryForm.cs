@@ -13,58 +13,78 @@ public partial class HistoryForm : Form
 
     private void InitializeComponent()
     {
-        this.listBoxHistory = new ListBox();
-        this.buttonBack = new Button();
-        this.label1 = new Label();
-        this.SuspendLayout();
-        // 
-        // label1
-        // 
-        this.label1.AutoSize = true;
-        this.label1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-        this.label1.Location = new Point(50, 20);
-        this.label1.Name = "label1";
-        this.label1.Size = new Size(120, 19);
-        this.label1.TabIndex = 0;
-        this.label1.Text = "Моя История:";
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HistoryForm));
+        listBoxHistory = new ListBox();
+        buttonBack = new Button();
+        buttonLogout = new Button();
+        labelWelcome = new Label();
+        SuspendLayout();
         // 
         // listBoxHistory
         // 
-        this.listBoxHistory.FormattingEnabled = true;
-        this.listBoxHistory.ItemHeight = 15;
-        this.listBoxHistory.Location = new Point(50, 50);
-        this.listBoxHistory.Name = "listBoxHistory";
-        this.listBoxHistory.Size = new Size(200, 184);
-        this.listBoxHistory.TabIndex = 1;
-        // Пример данных
-        this.listBoxHistory.Items.Add("01.04.2026 - Приём терапевта: Осмотр, рекомендации");
-        this.listBoxHistory.Items.Add("15.03.2026 - Анализы: Кровь - норма");
+        listBoxHistory.FormattingEnabled = true;
+        listBoxHistory.ItemHeight = 15;
+        listBoxHistory.Items.AddRange(new object[] { "01.04.2026 - Приём терапевта: Осмотр, рекомендации", "15.03.2026 - Анализы: Кровь - норма" });
+        listBoxHistory.Location = new Point(74, 113);
+        listBoxHistory.Name = "listBoxHistory";
+        listBoxHistory.Size = new Size(200, 169);
+        listBoxHistory.TabIndex = 1;
         // 
         // buttonBack
         // 
-        this.buttonBack.Location = new Point(50, 250);
-        this.buttonBack.Name = "buttonBack";
-        this.buttonBack.Size = new Size(200, 40);
-        this.buttonBack.TabIndex = 2;
-        this.buttonBack.Text = "Назад";
-        this.buttonBack.UseVisualStyleBackColor = true;
-        this.buttonBack.Click += new EventHandler(this.buttonBack_Click);
+        buttonBack.BackColor = Color.DarkSlateBlue;
+        buttonBack.ForeColor = Color.White;
+        buttonBack.Location = new Point(74, 328);
+        buttonBack.Name = "buttonBack";
+        buttonBack.Size = new Size(200, 40);
+        buttonBack.TabIndex = 2;
+        buttonBack.Text = "Назад";
+        buttonBack.UseVisualStyleBackColor = false;
+        buttonBack.Click += buttonBack_Click;
+        // 
+        // buttonLogout
+        // 
+        buttonLogout.BackColor = Color.Transparent;
+        buttonLogout.FlatAppearance.BorderSize = 0;
+        buttonLogout.FlatStyle = FlatStyle.Flat;
+        buttonLogout.ForeColor = Color.White;
+        buttonLogout.Image = (Image)resources.GetObject("buttonLogout.Image");
+        buttonLogout.Location = new Point(6, 2);
+        buttonLogout.Name = "buttonLogout";
+        buttonLogout.Size = new Size(50, 50);
+        buttonLogout.TabIndex = 9;
+        buttonLogout.TextAlign = ContentAlignment.BottomCenter;
+        buttonLogout.UseVisualStyleBackColor = false;
+        buttonLogout.Click += buttonLogout_Click;
+        // 
+        // labelWelcome
+        // 
+        labelWelcome.BackColor = Color.AliceBlue;
+        labelWelcome.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+        labelWelcome.Location = new Point(62, 22);
+        labelWelcome.Name = "labelWelcome";
+        labelWelcome.Size = new Size(212, 31);
+        labelWelcome.TabIndex = 10;
+        labelWelcome.Text = "Моя история:";
+        labelWelcome.TextAlign = ContentAlignment.MiddleCenter;
+        labelWelcome.Click += labelWelcome_Click;
         // 
         // HistoryForm
         // 
-        this.AutoScaleDimensions = new SizeF(7F, 15F);
-        this.AutoScaleMode = AutoScaleMode.Font;
-        this.ClientSize = new Size(300, 320);
-        this.Controls.Add(this.buttonBack);
-        this.Controls.Add(this.listBoxHistory);
-        this.Controls.Add(this.label1);
-        this.FormBorderStyle = FormBorderStyle.FixedDialog;
-        this.MaximizeBox = false;
-        this.Name = "HistoryForm";
-        this.StartPosition = FormStartPosition.CenterScreen;
-        this.Text = "Моя История";
-        this.ResumeLayout(false);
-        this.PerformLayout();
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        BackColor = Color.LightBlue;
+        ClientSize = new Size(352, 403);
+        Controls.Add(labelWelcome);
+        Controls.Add(buttonLogout);
+        Controls.Add(buttonBack);
+        Controls.Add(listBoxHistory);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        Name = "HistoryForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Моя История";
+        ResumeLayout(false);
     }
 
     private void buttonBack_Click(object sender, EventArgs e)
@@ -75,5 +95,16 @@ public partial class HistoryForm : Form
 
     private ListBox listBoxHistory;
     private Button buttonBack;
-    private Label label1;
+    private Label labelWelcome;
+    private Button buttonLogout;
+
+    private void labelWelcome_Click(object sender, EventArgs e)
+    {
+
+    }
+
+    private void buttonLogout_Click(object sender, EventArgs e)
+    {
+
+    }
 }

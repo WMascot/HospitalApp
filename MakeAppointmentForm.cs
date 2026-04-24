@@ -13,111 +13,150 @@ public partial class MakeAppointmentForm : Form
 
     private void InitializeComponent()
     {
-        this.label1 = new Label();
-        this.comboBoxService = new ComboBox();
-        this.label2 = new Label();
-        this.dateTimePicker = new DateTimePicker();
-        this.label3 = new Label();
-        this.comboBoxTime = new ComboBox();
-        this.buttonConfirm = new Button();
-        this.buttonBack = new Button();
-        this.SuspendLayout();
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MakeAppointmentForm));
+        label1 = new Label();
+        comboBoxService = new ComboBox();
+        label2 = new Label();
+        dateTimePicker = new DateTimePicker();
+        label3 = new Label();
+        comboBoxTime = new ComboBox();
+        buttonConfirm = new Button();
+        buttonBack = new Button();
+        labelWelcome = new Label();
+        buttonLogout = new Button();
+        SuspendLayout();
         // 
         // label1
         // 
-        this.label1.AutoSize = true;
-        this.label1.Location = new Point(50, 20);
-        this.label1.Name = "label1";
-        this.label1.Size = new Size(52, 15);
-        this.label1.TabIndex = 0;
-        this.label1.Text = "Услуга:";
+        label1.AutoSize = true;
+        label1.Location = new Point(74, 97);
+        label1.Name = "label1";
+        label1.Size = new Size(47, 15);
+        label1.TabIndex = 0;
+        label1.Text = "Услуга:";
         // 
         // comboBoxService
         // 
-        this.comboBoxService.DropDownStyle = ComboBoxStyle.DropDownList;
-        this.comboBoxService.FormattingEnabled = true;
-        this.comboBoxService.Items.AddRange(new object[] { "Приём терапевта", "УЗИ", "Анализы", "Кардиолог", "Невролог" });
-        this.comboBoxService.Location = new Point(50, 40);
-        this.comboBoxService.Name = "comboBoxService";
-        this.comboBoxService.Size = new Size(200, 23);
-        this.comboBoxService.TabIndex = 1;
+        comboBoxService.DropDownStyle = ComboBoxStyle.DropDownList;
+        comboBoxService.FormattingEnabled = true;
+        comboBoxService.Items.AddRange(new object[] { "Приём терапевта", "УЗИ", "Анализы", "Кардиолог", "Невролог" });
+        comboBoxService.Location = new Point(74, 117);
+        comboBoxService.Name = "comboBoxService";
+        comboBoxService.Size = new Size(200, 23);
+        comboBoxService.TabIndex = 1;
         // 
         // label2
         // 
-        this.label2.AutoSize = true;
-        this.label2.Location = new Point(50, 80);
-        this.label2.Name = "label2";
-        this.label2.Size = new Size(40, 15);
-        this.label2.TabIndex = 2;
-        this.label2.Text = "Дата:";
+        label2.AutoSize = true;
+        label2.Location = new Point(74, 141);
+        label2.Name = "label2";
+        label2.Size = new Size(35, 15);
+        label2.TabIndex = 2;
+        label2.Text = "Дата:";
         // 
         // dateTimePicker
         // 
-        this.dateTimePicker.Location = new Point(50, 100);
-        this.dateTimePicker.Name = "dateTimePicker";
-        this.dateTimePicker.Size = new Size(200, 23);
-        this.dateTimePicker.TabIndex = 3;
-        this.dateTimePicker.MinDate = DateTime.Today;
+        dateTimePicker.Location = new Point(74, 161);
+        dateTimePicker.MinDate = new DateTime(2026, 4, 24, 0, 0, 0, 0);
+        dateTimePicker.Name = "dateTimePicker";
+        dateTimePicker.Size = new Size(200, 23);
+        dateTimePicker.TabIndex = 3;
         // 
         // label3
         // 
-        this.label3.AutoSize = true;
-        this.label3.Location = new Point(50, 140);
-        this.label3.Name = "label3";
-        this.label3.Size = new Size(44, 15);
-        this.label3.TabIndex = 4;
-        this.label3.Text = "Время:";
+        label3.AutoSize = true;
+        label3.Location = new Point(74, 201);
+        label3.Name = "label3";
+        label3.Size = new Size(45, 15);
+        label3.TabIndex = 4;
+        label3.Text = "Время:";
         // 
         // comboBoxTime
         // 
-        this.comboBoxTime.DropDownStyle = ComboBoxStyle.DropDownList;
-        this.comboBoxTime.FormattingEnabled = true;
-        this.comboBoxTime.Items.AddRange(new object[] { "09:00", "10:00", "11:00", "14:00", "15:00", "16:00" });
-        this.comboBoxTime.Location = new Point(50, 160);
-        this.comboBoxTime.Name = "comboBoxTime";
-        this.comboBoxTime.Size = new Size(200, 23);
-        this.comboBoxTime.TabIndex = 5;
+        comboBoxTime.DropDownStyle = ComboBoxStyle.DropDownList;
+        comboBoxTime.FormattingEnabled = true;
+        comboBoxTime.Items.AddRange(new object[] { "09:00", "10:00", "11:00", "14:00", "15:00", "16:00" });
+        comboBoxTime.Location = new Point(74, 221);
+        comboBoxTime.Name = "comboBoxTime";
+        comboBoxTime.Size = new Size(200, 23);
+        comboBoxTime.TabIndex = 5;
         // 
         // buttonConfirm
         // 
-        this.buttonConfirm.Location = new Point(50, 200);
-        this.buttonConfirm.Name = "buttonConfirm";
-        this.buttonConfirm.Size = new Size(200, 30);
-        this.buttonConfirm.TabIndex = 6;
-        this.buttonConfirm.Text = "Подтвердить запись";
-        this.buttonConfirm.UseVisualStyleBackColor = true;
-        this.buttonConfirm.Click += new EventHandler(this.buttonConfirm_Click);
+        buttonConfirm.BackColor = Color.DarkSlateBlue;
+        buttonConfirm.ForeColor = Color.White;
+        buttonConfirm.Location = new Point(74, 271);
+        buttonConfirm.Name = "buttonConfirm";
+        buttonConfirm.Size = new Size(200, 45);
+        buttonConfirm.TabIndex = 6;
+        buttonConfirm.Text = "Подтвердить запись";
+        buttonConfirm.UseVisualStyleBackColor = false;
+        buttonConfirm.Click += buttonConfirm_Click;
         // 
         // buttonBack
         // 
-        this.buttonBack.Location = new Point(50, 240);
-        this.buttonBack.Name = "buttonBack";
-        this.buttonBack.Size = new Size(200, 30);
-        this.buttonBack.TabIndex = 7;
-        this.buttonBack.Text = "Назад";
-        this.buttonBack.UseVisualStyleBackColor = true;
-        this.buttonBack.Click += new EventHandler(this.buttonBack_Click);
+        buttonBack.BackColor = Color.DarkSlateBlue;
+        buttonBack.ForeColor = Color.White;
+        buttonBack.Location = new Point(74, 333);
+        buttonBack.Name = "buttonBack";
+        buttonBack.Size = new Size(200, 45);
+        buttonBack.TabIndex = 7;
+        buttonBack.Text = "Назад";
+        buttonBack.UseVisualStyleBackColor = false;
+        buttonBack.Click += buttonBack_Click;
+        // 
+        // labelWelcome
+        // 
+        labelWelcome.BackColor = Color.AliceBlue;
+        labelWelcome.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+        labelWelcome.Location = new Point(50, 17);
+        labelWelcome.Name = "labelWelcome";
+        labelWelcome.Size = new Size(250, 35);
+        labelWelcome.TabIndex = 8;
+        labelWelcome.Text = "Запись на услугу:";
+        labelWelcome.TextAlign = ContentAlignment.MiddleCenter;
+        // 
+        // buttonLogout
+        // 
+        buttonLogout.BackColor = Color.Transparent;
+        buttonLogout.FlatAppearance.BorderSize = 0;
+        buttonLogout.FlatStyle = FlatStyle.Flat;
+        buttonLogout.ForeColor = Color.White;
+        Image logImage = (Image)resources.GetObject("buttonLogout.Image");
+        Image rlogImage = new Bitmap(logImage, new Size(40, 40));
+        buttonLogout.Image = rlogImage;
+
+        buttonLogout.Location = new Point(4, 12);
+        buttonLogout.Name = "buttonLogout";
+        buttonLogout.Size = new Size(40, 40);
+        buttonLogout.TabIndex = 9;
+        buttonLogout.TextAlign = ContentAlignment.BottomCenter;
+        buttonLogout.UseVisualStyleBackColor = false;
+        buttonLogout.Click += buttonLogout_Click;
         // 
         // MakeAppointmentForm
         // 
-        this.AutoScaleDimensions = new SizeF(7F, 15F);
-        this.AutoScaleMode = AutoScaleMode.Font;
-        this.ClientSize = new Size(300, 300);
-        this.Controls.Add(this.buttonBack);
-        this.Controls.Add(this.buttonConfirm);
-        this.Controls.Add(this.comboBoxTime);
-        this.Controls.Add(this.label3);
-        this.Controls.Add(this.dateTimePicker);
-        this.Controls.Add(this.label2);
-        this.Controls.Add(this.comboBoxService);
-        this.Controls.Add(this.label1);
-        this.FormBorderStyle = FormBorderStyle.FixedDialog;
-        this.MaximizeBox = false;
-        this.Name = "MakeAppointmentForm";
-        this.StartPosition = FormStartPosition.CenterScreen;
-        this.Text = "Запись на услугу";
-        this.ResumeLayout(false);
-        this.PerformLayout();
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        BackColor = Color.LightBlue;
+        ClientSize = new Size(352, 403);
+        Controls.Add(buttonLogout);
+        Controls.Add(labelWelcome);
+        Controls.Add(buttonBack);
+        Controls.Add(buttonConfirm);
+        Controls.Add(comboBoxTime);
+        Controls.Add(label3);
+        Controls.Add(dateTimePicker);
+        Controls.Add(label2);
+        Controls.Add(comboBoxService);
+        Controls.Add(label1);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        Name = "MakeAppointmentForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Запись на услугу";
+        ResumeLayout(false);
+        PerformLayout();
     }
 
     private void buttonConfirm_Click(object sender, EventArgs e)
@@ -140,5 +179,12 @@ public partial class MakeAppointmentForm : Form
     private Label label3;
     private ComboBox comboBoxTime;
     private Button buttonConfirm;
+    private Label labelWelcome;
+    private Button buttonLogout;
     private Button buttonBack;
+
+    private void buttonLogout_Click(object sender, EventArgs e)
+    {
+
+    }
 }

@@ -59,15 +59,5 @@ namespace HospitalApp.Properties {
                 resourceCulture = value;
             }
         }
-        
-        /// <summary>
-        ///   Поиск локализованного ресурса типа System.Byte[].
-        /// </summary>
-        internal static byte[] logoImg {
-            get {
-                object obj = ResourceManager.GetObject("logoImg", resourceCulture);
-                return ((byte[])(obj));
-            }
-        }
     }
 }

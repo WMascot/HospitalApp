@@ -13,107 +13,209 @@ public partial class EditDataForm : Form
 
     private void InitializeComponent()
     {
-        this.labelName = new Label();
-        this.textBoxName = new TextBox();
-        this.labelPhone = new Label();
-        this.textBoxPhone = new TextBox();
-        this.labelEmail = new Label();
-        this.textBoxEmail = new TextBox();
-        this.buttonSave = new Button();
-        this.buttonCancel = new Button();
-        this.SuspendLayout();
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EditDataForm));
+        labelName = new Label();
+        textBoxName = new TextBox();
+        labelPhone = new Label();
+        textBoxPhone = new TextBox();
+        labelEmail = new Label();
+        textBoxEmail = new TextBox();
+        buttonSave = new Button();
+        buttonCancel = new Button();
+        buttonLogout = new Button();
+        labelWelcome = new Label();
+        textBox1 = new TextBox();
+        label1 = new Label();
+        textBox2 = new TextBox();
+        label2 = new Label();
+        textBox3 = new TextBox();
+        label3 = new Label();
+        SuspendLayout();
         // 
         // labelName
         // 
-        this.labelName.AutoSize = true;
-        this.labelName.Location = new Point(50, 20);
-        this.labelName.Name = "labelName";
-        this.labelName.Size = new Size(41, 15);
-        this.labelName.TabIndex = 0;
-        this.labelName.Text = "Имя:";
+        labelName.AutoSize = true;
+        labelName.BackColor = Color.AliceBlue;
+        labelName.Location = new Point(76, 62);
+        labelName.Name = "labelName";
+        labelName.Size = new Size(37, 15);
+        labelName.TabIndex = 0;
+        labelName.Text = "ФИО:";
         // 
         // textBoxName
         // 
-        this.textBoxName.Location = new Point(50, 40);
-        this.textBoxName.Name = "textBoxName";
-        this.textBoxName.Size = new Size(200, 23);
-        this.textBoxName.TabIndex = 1;
-        this.textBoxName.Text = "Иван Иванов";
+        textBoxName.Location = new Point(76, 80);
+        textBoxName.Name = "textBoxName";
+        textBoxName.Size = new Size(200, 23);
+        textBoxName.TabIndex = 1;
         // 
         // labelPhone
         // 
-        this.labelPhone.AutoSize = true;
-        this.labelPhone.Location = new Point(50, 80);
-        this.labelPhone.Name = "labelPhone";
-        this.labelPhone.Size = new Size(65, 15);
-        this.labelPhone.TabIndex = 2;
-        this.labelPhone.Text = "Телефон:";
+        labelPhone.AutoSize = true;
+        labelPhone.BackColor = Color.AliceBlue;
+        labelPhone.Location = new Point(76, 150);
+        labelPhone.Name = "labelPhone";
+        labelPhone.Size = new Size(59, 15);
+        labelPhone.TabIndex = 2;
+        labelPhone.Text = "Телефон:";
         // 
         // textBoxPhone
         // 
-        this.textBoxPhone.Location = new Point(50, 100);
-        this.textBoxPhone.Name = "textBoxPhone";
-        this.textBoxPhone.Size = new Size(200, 23);
-        this.textBoxPhone.TabIndex = 3;
-        this.textBoxPhone.Text = "+7 (999) 123-45-67";
+        textBoxPhone.Location = new Point(76, 168);
+        textBoxPhone.Name = "textBoxPhone";
+        textBoxPhone.Size = new Size(200, 23);
+        textBoxPhone.TabIndex = 3;
         // 
         // labelEmail
         // 
-        this.labelEmail.AutoSize = true;
-        this.labelEmail.Location = new Point(50, 140);
-        this.labelEmail.Name = "labelEmail";
-        this.labelEmail.Size = new Size(46, 15);
-        this.labelEmail.TabIndex = 4;
-        this.labelEmail.Text = "Email:";
+        labelEmail.AutoSize = true;
+        labelEmail.BackColor = Color.AliceBlue;
+        labelEmail.Location = new Point(76, 282);
+        labelEmail.Name = "labelEmail";
+        labelEmail.Size = new Size(44, 15);
+        labelEmail.TabIndex = 4;
+        labelEmail.Text = "Почта:";
         // 
         // textBoxEmail
         // 
-        this.textBoxEmail.Location = new Point(50, 160);
-        this.textBoxEmail.Name = "textBoxEmail";
-        this.textBoxEmail.Size = new Size(200, 23);
-        this.textBoxEmail.TabIndex = 5;
-        this.textBoxEmail.Text = "ivan@example.com";
+        textBoxEmail.Location = new Point(76, 300);
+        textBoxEmail.Name = "textBoxEmail";
+        textBoxEmail.Size = new Size(200, 23);
+        textBoxEmail.TabIndex = 5;
         // 
         // buttonSave
         // 
-        this.buttonSave.Location = new Point(50, 200);
-        this.buttonSave.Name = "buttonSave";
-        this.buttonSave.Size = new Size(90, 30);
-        this.buttonSave.TabIndex = 6;
-        this.buttonSave.Text = "Сохранить";
-        this.buttonSave.UseVisualStyleBackColor = true;
-        this.buttonSave.Click += new EventHandler(this.buttonSave_Click);
+        buttonSave.BackColor = Color.DarkSlateBlue;
+        buttonSave.ForeColor = Color.White;
+        buttonSave.Location = new Point(26, 328);
+        buttonSave.Name = "buttonSave";
+        buttonSave.Size = new Size(124, 43);
+        buttonSave.TabIndex = 6;
+        buttonSave.Text = "Сохранить";
+        buttonSave.UseVisualStyleBackColor = false;
+        buttonSave.Click += buttonSave_Click;
         // 
         // buttonCancel
         // 
-        this.buttonCancel.Location = new Point(160, 200);
-        this.buttonCancel.Name = "buttonCancel";
-        this.buttonCancel.Size = new Size(90, 30);
-        this.buttonCancel.TabIndex = 7;
-        this.buttonCancel.Text = "Отмена";
-        this.buttonCancel.UseVisualStyleBackColor = true;
-        this.buttonCancel.Click += new EventHandler(this.buttonCancel_Click);
+        buttonCancel.BackColor = Color.DarkSlateBlue;
+        buttonCancel.ForeColor = Color.White;
+        buttonCancel.Location = new Point(198, 328);
+        buttonCancel.Name = "buttonCancel";
+        buttonCancel.Size = new Size(124, 43);
+        buttonCancel.TabIndex = 7;
+        buttonCancel.Text = "Отмена";
+        buttonCancel.UseVisualStyleBackColor = false;
+        buttonCancel.Click += buttonCancel_Click;
+        // 
+        // buttonLogout
+        // 
+        buttonLogout.BackColor = Color.Transparent;
+        buttonLogout.FlatAppearance.BorderSize = 0;
+        buttonLogout.FlatStyle = FlatStyle.Flat;
+        buttonLogout.ForeColor = Color.White;
+        buttonLogout.Image = (Image)resources.GetObject("buttonLogout.Image");
+        buttonLogout.Location = new Point(12, 2);
+        buttonLogout.Name = "buttonLogout";
+        buttonLogout.Size = new Size(50, 50);
+        buttonLogout.TabIndex = 8;
+        buttonLogout.TextAlign = ContentAlignment.BottomCenter;
+        buttonLogout.UseVisualStyleBackColor = false;
+        buttonLogout.Click += buttonLogout_Click;
+        // 
+        // labelWelcome
+        // 
+        labelWelcome.BackColor = Color.AliceBlue;
+        labelWelcome.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
+        labelWelcome.Location = new Point(76, 21);
+        labelWelcome.Name = "labelWelcome";
+        labelWelcome.Size = new Size(200, 31);
+        labelWelcome.TabIndex = 9;
+        labelWelcome.Text = "Изменить данные:";
+        labelWelcome.TextAlign = ContentAlignment.MiddleCenter;
+        labelWelcome.Click += labelWelcome_Click;
+        // 
+        // textBox1
+        // 
+        textBox1.Location = new Point(76, 124);
+        textBox1.Name = "textBox1";
+        textBox1.Size = new Size(200, 23);
+        textBox1.TabIndex = 11;
+        // 
+        // label1
+        // 
+        label1.AutoSize = true;
+        label1.BackColor = Color.AliceBlue;
+        label1.Location = new Point(76, 106);
+        label1.Name = "label1";
+        label1.Size = new Size(93, 15);
+        label1.TabIndex = 10;
+        label1.Text = "Дата рождения:";
+        // 
+        // textBox2
+        // 
+        textBox2.Location = new Point(76, 212);
+        textBox2.Name = "textBox2";
+        textBox2.Size = new Size(200, 23);
+        textBox2.TabIndex = 13;
+        // 
+        // label2
+        // 
+        label2.AutoSize = true;
+        label2.BackColor = Color.AliceBlue;
+        label2.Location = new Point(76, 194);
+        label2.Name = "label2";
+        label2.Size = new Size(33, 15);
+        label2.TabIndex = 12;
+        label2.Text = "Пол:";
+        label2.Click += label2_Click;
+        // 
+        // textBox3
+        // 
+        textBox3.Location = new Point(76, 256);
+        textBox3.Name = "textBox3";
+        textBox3.Size = new Size(200, 23);
+        textBox3.TabIndex = 15;
+        // 
+        // label3
+        // 
+        label3.AutoSize = true;
+        label3.BackColor = Color.AliceBlue;
+        label3.Location = new Point(76, 238);
+        label3.Name = "label3";
+        label3.Size = new Size(43, 15);
+        label3.TabIndex = 14;
+        label3.Text = "Адрес:";
         // 
         // EditDataForm
         // 
-        this.AutoScaleDimensions = new SizeF(7F, 15F);
-        this.AutoScaleMode = AutoScaleMode.Font;
-        this.ClientSize = new Size(300, 260);
-        this.Controls.Add(this.buttonCancel);
-        this.Controls.Add(this.buttonSave);
-        this.Controls.Add(this.textBoxEmail);
-        this.Controls.Add(this.labelEmail);
-        this.Controls.Add(this.textBoxPhone);
-        this.Controls.Add(this.labelPhone);
-        this.Controls.Add(this.textBoxName);
-        this.Controls.Add(this.labelName);
-        this.FormBorderStyle = FormBorderStyle.FixedDialog;
-        this.MaximizeBox = false;
-        this.Name = "EditDataForm";
-        this.StartPosition = FormStartPosition.CenterScreen;
-        this.Text = "Изменить данные";
-        this.ResumeLayout(false);
-        this.PerformLayout();
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        BackColor = Color.LightBlue;
+        ClientSize = new Size(352, 403);
+        Controls.Add(textBox3);
+        Controls.Add(label3);
+        Controls.Add(textBox2);
+        Controls.Add(label2);
+        Controls.Add(textBox1);
+        Controls.Add(label1);
+        Controls.Add(labelWelcome);
+        Controls.Add(buttonLogout);
+        Controls.Add(buttonCancel);
+        Controls.Add(buttonSave);
+        Controls.Add(textBoxEmail);
+        Controls.Add(labelEmail);
+        Controls.Add(textBoxPhone);
+        Controls.Add(labelPhone);
+        Controls.Add(textBoxName);
+        Controls.Add(labelName);
+        FormBorderStyle = FormBorderStyle.FixedDialog;
+        MaximizeBox = false;
+        Name = "EditDataForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Изменить данные";
+        Load += EditDataForm_Load;
+        ResumeLayout(false);
+        PerformLayout();
     }
 
     private void buttonSave_Click(object sender, EventArgs e)
@@ -136,5 +238,33 @@ public partial class EditDataForm : Form
     private Label labelEmail;
     private TextBox textBoxEmail;
     private Button buttonSave;
+    private Button buttonLogout;
+    private Label labelWelcome;
+    private TextBox textBox1;
+    private Label label1;
+    private TextBox textBox2;
+    private Label label2;
+    private TextBox textBox3;
+    private Label label3;
     private Button buttonCancel;
+
+    private void EditDataForm_Load(object sender, EventArgs e)
+    {
+
+    }
+
+    private void labelWelcome_Click(object sender, EventArgs e)
+    {
+
+    }
+
+    private void label2_Click(object sender, EventArgs e)
+    {
+
+    }
+
+    private void buttonLogout_Click(object sender, EventArgs e)
+    {
+
+    }
 }
